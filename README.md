@@ -137,7 +137,7 @@ skillconnect/
 
 | Member | Responsibility |
 |---|---|
-| | Frontend | Masum Thakre
-| | Course service | Masum Thakre
-| | Enrollment and auth services | Masum Thakre
-| | Integration, testing, documentation | Masum Thakre
+| Masum Thakre| Frontend |
+| Masum Thakre| Course service |
+| Masum Thakre| Enrollment and auth services |
+| Masum Thakre| Integration, testing, documentation |
