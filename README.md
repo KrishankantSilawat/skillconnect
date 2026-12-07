@@ -133,11 +133,3 @@ skillconnect/
 - The three services share one MySQL database but each owns its own table.
 
 
-## Team
-
-| Member | Responsibility |
-|---|---|
-| | Frontend | Masum Thakre
-| | Course service | Masum Thakre
-| | Enrollment and auth services | Masum Thakre
-| | Integration, testing, documentation | Masum Thakre
