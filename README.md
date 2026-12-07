@@ -132,18 +132,12 @@ skillconnect/
 - No Docker, API gateway or service discovery; the Vite proxy plays the gateway role in development.
 - The three services share one MySQL database but each owns its own table.
 
-## Submission checklist
-
-- [ ] Screenshots of: login, register, course list (with a search), course details, enrollment success, My enrollments, admin page (add, edit, delete)
-- [ ] `mvn test` output for the three services
-- [ ] Push to Git and add the repository link here: `<your-repo-link>`
-- [ ] Demo flow: register, search, view details, enroll, My enrollments, then log in as admin, add, update, delete a course
 
 ## Team
 
 | Member | Responsibility |
 |---|---|
-| | Frontend |
-| | Course service |
-| | Enrollment and auth services |
-| | Integration, testing, documentation |
+| | Frontend | Masum Thakre
+| | Course service | Masum Thakre
+| | Enrollment and auth services | Masum Thakre
+| | Integration, testing, documentation | Masum Thakre
